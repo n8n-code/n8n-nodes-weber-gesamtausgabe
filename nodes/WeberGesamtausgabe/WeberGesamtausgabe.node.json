@@ -1,0 +1,20 @@
+{
+  "node": "N8nDevWeberGesamtausgabe",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": [
+    "Development"
+  ],
+  "resources": {
+    "primaryDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-weber-gesamtausgabe"
+      }
+    ],
+    "credentialDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-weber-gesamtausgabe?tab=readme-ov-file#credentials"
+      }
+    ]
+  }
+}
